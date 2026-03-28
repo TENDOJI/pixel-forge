@@ -93,10 +93,10 @@ export function edgeSpreadRemove(imageData, tr, tg, tb, tol) {
 }
 
 // ── Draw checkerboard + image on preview canvas ──
-export function drawPreview(cv, img) {
-  const cw = cv.parentElement?.clientWidth || 340;
-  const maxH = 340;
-  const sc = Math.min(1, (cw - 16) / img.width, maxH / img.height);
+export function drawPreview(cv, img, maxW, maxH) {
+  const cw = maxW || cv.parentElement?.clientWidth || 600;
+  const ch = maxH || 600;
+  const sc = Math.min(2, (cw - 16) / img.width, ch / img.height);
   cv.width = Math.round(img.width * sc);
   cv.height = Math.round(img.height * sc);
   const ctx = cv.getContext("2d");

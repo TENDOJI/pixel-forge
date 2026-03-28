@@ -2,19 +2,22 @@
 <html lang="zh">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#1a1525" />
-    <meta name="description" content="Pixel Forge - 假像素→真像素 · 抠图 · 去水印 · 吸色蔓延 · 橡皮擦" />
-    <title>Pixel Forge</title>
+    <meta name="description" content="Pixel Forge - 像素化 · 抠图 · 去水印 · 吸色蔓延去色 · 橡皮擦 — 桌面端图片处理工具" />
+    <title>Pixel Forge — 像素艺术图片处理工具</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <style>
       * { margin: 0; padding: 0; box-sizing: border-box; }
-      body { font-family: 'Inter', system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; background: #0f0d17; }
-      #root { min-height: 100vh; min-height: 100dvh; }
+      body {
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        background: #0f0d17;
+        overflow: hidden;
+      }
+      #root { height: 100vh; height: 100dvh; }
     </style>
   </head>
   <body>
